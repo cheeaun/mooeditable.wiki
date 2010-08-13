@@ -20,7 +20,7 @@ h2. Lightweight versions
 * TinyEditor (jQuery) "http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/":http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/
 * Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
 * dijit.Editor (Dojo) "http://www.dojotoolkit.org/reference-guide/dijit/Editor.html":http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
-* CLEditor "http://premiumsoftware.net/cleditor/":http://premiumsoftware.net/cleditor/
+* CLEditor (jQuery) "http://premiumsoftware.net/cleditor/":http://premiumsoftware.net/cleditor/
 
 h2. Heavyweights
 
