@@ -8,7 +8,7 @@ h2. Lightweight versions
 * jWYSIWYG (jQuery) "http://code.google.com/p/jwysiwyg/":http://code.google.com/p/jwysiwyg/
 * ggEdit (MooTools) "http://code.google.com/p/ggedit/":http://code.google.com/p/ggedit/
 * YUI Rich Text Editor - SimpleEditor (YUI) "http://developer.yahoo.com/yui/editor/":http://developer.yahoo.com/yui/editor/
-* uEditor (jQuery) "http://upian.net/denis/uEditor/doc.en.html":http://upian.net/denis/uEditor/doc.en.html
+* uEditor (jQuery) "http://www.upian.com/upiansource/ueditor/en/":http://www.upian.com/upiansource/ueditor/en/
 * Loki "http://code.google.com/p/loki-editor/":http://code.google.com/p/loki-editor/
 * MooRTE "http://github.com/siteroller/moorte":http://github.com/siteroller/moorte
 * WYMeditor "http://www.wymeditor.org/":http://www.wymeditor.org/
