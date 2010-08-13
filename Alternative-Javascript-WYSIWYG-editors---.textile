@@ -1,6 +1,6 @@
 h2. Lightweight versions
 
-* PunyMCE, from the authors of TinyMCE "http://code.google.com/p/punymce/":http://code.google.com/p/punymce/
+* PunyMCE, from the authors of TinyMCE "http://github.com/spocke/punymce":http://github.com/spocke/punymce
 * NicEdit "http://nicedit.com/":http://nicedit.com/
 * WysiHat (Prototype) "http://github.com/37signals/wysihat":http://github.com/37signals/wysihat
 * widgEditor "http://code.google.com/p/widgeditor/":http://code.google.com/p/widgeditor/
