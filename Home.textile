@@ -1,1 +1,5 @@
-Welcome to the mooeditable wiki!
+h1. Welcome to the MooEditable wiki!
+
+* *Project page*: "http://cheeaun.github.com/mooeditable/":http://cheeaun.github.com/mooeditable/
+* *Discussion*: "http://groups.google.com/group/mooeditable":http://groups.google.com/group/mooeditable
+* *Issue tracker*: "http://cheeaun.lighthouseapp.com/projects/25080-mooeditable":http://cheeaun.lighthouseapp.com/projects/25080-mooeditable
