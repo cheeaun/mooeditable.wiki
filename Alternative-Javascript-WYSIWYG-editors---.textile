@@ -10,7 +10,7 @@ h2. Lightweight versions
 * YUI Rich Text Editor - SimpleEditor (YUI) "http://developer.yahoo.com/yui/editor/":http://developer.yahoo.com/yui/editor/
 * uEditor (jQuery) "http://upian.net/denis/uEditor/doc.en.html":http://upian.net/denis/uEditor/doc.en.html
 * Loki "http://code.google.com/p/loki-editor/":http://code.google.com/p/loki-editor/
-* mooinline "http://code.google.com/p/mooinline/":http://code.google.com/p/mooinline/
+* MooRTE "http://github.com/siteroller/moorte":http://github.com/siteroller/moorte
 * WYMeditor "http://www.wymeditor.org/":http://www.wymeditor.org/
 * WMD - Markdown Editor "http://wmd-editor.com/":http://wmd-editor.com/
 
