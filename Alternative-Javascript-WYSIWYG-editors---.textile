@@ -19,6 +19,7 @@ h2. Lightweight versions
 * jHtmlArea (jQuery) "http://jhtmlarea.codeplex.com/":http://jhtmlarea.codeplex.com/
 * TinyEditor (jQuery) "http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/":http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/
 * Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
+* dijit.Editor (Dojo) "http://www.dojotoolkit.org/reference-guide/dijit/Editor.html":http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
 
 h2. Heavyweights
 
