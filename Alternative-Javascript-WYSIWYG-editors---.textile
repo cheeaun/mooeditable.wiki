@@ -18,4 +18,5 @@ h2. Heavyweights
 
 * TinyMCE "http://tinymce.moxiecode.com/":http://tinymce.moxiecode.com/
 * FCKeditor "http://www.fckeditor.net/":http://www.fckeditor.net/
+* CKEditor (next generation of FCKeditor) "http://ckeditor.com/":http://ckeditor.com/
 * YUI Rich Text Editor - Editor (YUI) "http://developer.yahoo.com/yui/editor/":http://developer.yahoo.com/yui/editor/
