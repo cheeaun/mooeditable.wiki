@@ -13,6 +13,7 @@ h2. Lightweight versions
 * MooRTE "http://github.com/siteroller/moorte":http://github.com/siteroller/moorte
 * WYMeditor "http://www.wymeditor.org/":http://www.wymeditor.org/
 * WMD - Markdown Editor "http://wmd-editor.com/":http://wmd-editor.com/
+* Closure Library goog.editor "http://code.google.com/p/closure-library/":http://code.google.com/p/closure-library/ ("demo":http://closure-library.googlecode.com/svn/trunk/closure/goog/demos/editor/editor.html)
 
 h2. Heavyweights
 
