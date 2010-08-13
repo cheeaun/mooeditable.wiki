@@ -18,6 +18,7 @@ h2. Lightweight versions
 * wkrte (jQuery) "http://wkrte.googlecode.com/":http://wkrte.googlecode.com/
 * jHtmlArea (jQuery) "http://jhtmlarea.codeplex.com/":http://jhtmlarea.codeplex.com/
 * TinyEditor (jQuery) "http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/":http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/
+* Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
 
 h2. Heavyweights
 
