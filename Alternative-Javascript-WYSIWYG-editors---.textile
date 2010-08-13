@@ -12,6 +12,7 @@ h2. Lightweight versions
 * Loki "http://code.google.com/p/loki-editor/":http://code.google.com/p/loki-editor/
 * mooinline "http://code.google.com/p/mooinline/":http://code.google.com/p/mooinline/
 * WYMeditor "http://www.wymeditor.org/":http://www.wymeditor.org/
+* WMD - Markdown Editor "http://wmd-editor.com/":http://wmd-editor.com/
 
 h2. Heavyweights
 
