@@ -11,7 +11,6 @@ h2. Lightweight versions
 * uEditor (jQuery) "http://www.upian.com/upiansource/ueditor/en/":http://www.upian.com/upiansource/ueditor/en/
 * Loki "http://code.google.com/p/loki-editor/":http://code.google.com/p/loki-editor/
 * MooRTE (MooTools) "http://github.com/siteroller/moorte":http://github.com/siteroller/moorte
-* WYMeditor "http://www.wymeditor.org/":http://www.wymeditor.org/
 * WMD - Markdown Editor "http://wmd-editor.com/":http://wmd-editor.com/
 * goog.editor (Closure Library) "http://code.google.com/p/closure-library/":http://code.google.com/p/closure-library/ ("demo":http://closure-library.googlecode.com/svn/trunk/closure/goog/demos/editor/editor.html)
 * lwrte (jQuery) "http://lwrte.googlecode.com/":http://lwrte.googlecode.com/
