@@ -20,6 +20,7 @@ h2. Lightweight versions
 * Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
 * dijit.Editor (Dojo) "http://www.dojotoolkit.org/reference-guide/dijit/Editor.html":http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
 * CLEditor (jQuery) "http://premiumsoftware.net/cleditor/":http://premiumsoftware.net/cleditor/
+* wysihtml5 "https://github.com/xing/wysihtml5":https://github.com/xing/wysihtml5
 
 h2. Heavyweights
 
