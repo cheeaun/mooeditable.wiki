@@ -21,7 +21,7 @@ h2. Lightweight versions
 * dijit.Editor (Dojo) "http://www.dojotoolkit.org/reference-guide/dijit/Editor.html":http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
 * CLEditor (jQuery) "http://premiumsoftware.net/cleditor/":http://premiumsoftware.net/cleditor/
 * wysihtml5 "https://github.com/xing/wysihtml5":https://github.com/xing/wysihtml5
-* WYSIWYG (jQuery) <http://maccman.github.com/wysiwyg/>
+* WYSIWYG (jQuery) "http://maccman.github.com/wysiwyg/":http://maccman.github.com/wysiwyg/
 
 h2. Heavyweights
 
