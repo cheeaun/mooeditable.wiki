@@ -22,6 +22,7 @@ h2. Lightweight versions
 * CLEditor (jQuery) "http://premiumsoftware.net/cleditor/":http://premiumsoftware.net/cleditor/
 * wysihtml5 "https://github.com/xing/wysihtml5":https://github.com/xing/wysihtml5
 * WYSIWYG (jQuery) "http://maccman.github.com/wysiwyg/":http://maccman.github.com/wysiwyg/
+* Redactor (jQuery) "http://redactorjs.com/":http://redactorjs.com/
 
 h2. Heavyweights
 
