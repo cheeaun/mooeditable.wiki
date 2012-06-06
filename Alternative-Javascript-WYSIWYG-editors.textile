@@ -30,5 +30,5 @@ h2. Heavyweights
 * FCKeditor "http://www.fckeditor.net/":http://www.fckeditor.net/
 * CKEditor (next generation of FCKeditor) "http://ckeditor.com/":http://ckeditor.com/
 * YUI Rich Text Editor - Editor (YUI) "http://developer.yahoo.com/yui/editor/":http://developer.yahoo.com/yui/editor/
-* elRTE (jQuery UI) "http://elrte.ru/en/":http://elrte.ru/en/
+* elRTE (jQuery UI) "http://elrte.org":http://elrte.org/
 * Mercury Editor (jQuery, CoffeeScript, Rails) "http://jejacks0n.github.com/mercury/":http://jejacks0n.github.com/mercury/
