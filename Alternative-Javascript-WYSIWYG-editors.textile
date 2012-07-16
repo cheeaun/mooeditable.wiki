@@ -17,7 +17,6 @@ h2. Lightweight versions
 * wkrte (jQuery) "http://wkrte.googlecode.com/":http://wkrte.googlecode.com/
 * jHtmlArea (jQuery) "http://jhtmlarea.codeplex.com/":http://jhtmlarea.codeplex.com/
 * TinyEditor (jQuery) "http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/":http://www.leigeber.com/2010/02/javascript-wysiwyg-editor/
-* Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
 * dijit.Editor (Dojo) "http://www.dojotoolkit.org/reference-guide/dijit/Editor.html":http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
 * CLEditor (jQuery) "http://premiumsoftware.net/cleditor/":http://premiumsoftware.net/cleditor/
 * wysihtml5 "https://github.com/xing/wysihtml5":https://github.com/xing/wysihtml5
@@ -26,6 +25,7 @@ h2. Lightweight versions
 
 h2. Heavyweights
 
+* Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
 * TinyMCE "http://tinymce.moxiecode.com/":http://tinymce.moxiecode.com/
 * FCKeditor "http://www.fckeditor.net/":http://www.fckeditor.net/
 * CKEditor (next generation of FCKeditor) "http://ckeditor.com/":http://ckeditor.com/
