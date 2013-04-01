@@ -22,7 +22,7 @@ h2. Lightweight versions
 * wysihtml5 "https://github.com/xing/wysihtml5":https://github.com/xing/wysihtml5
 * WYSIWYG (jQuery) "http://maccman.github.com/wysiwyg/":http://maccman.github.com/wysiwyg/
 * Redactor (jQuery) "http://redactorjs.com/":http://redactorjs.com/
-* SimpleHtml5Editor (ZeptoJs and coffeescript): https://github.com/TheOtherNet/simpleHtml5Editor
+* SimpleHtml5Editor (ZeptoJs and coffeescript): "https://github.com/TheOtherNet/simpleHtml5Editor":https://github.com/TheOtherNet/simpleHtml5Editor
 
 h2. Heavyweights
 
