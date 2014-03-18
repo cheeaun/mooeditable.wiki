@@ -25,6 +25,7 @@ h2. Lightweight versions
 * SimpleHtml5Editor (ZeptoJs and coffeescript): "https://github.com/TheOtherNet/simpleHtml5Editor":https://github.com/TheOtherNet/simpleHtml5Editor
 * bootstrap-wysiwyg (jQuery) "https://github.com/mindmup/bootstrap-wysiwyg/":https://github.com/mindmup/bootstrap-wysiwyg/
 * rataeditor (jQuery) "http://github.com/jfuentesa/rataeditor":http://github.com/jfuentesa/rataeditor
+* summernote (jQuery) "http://hackerwins.github.io/summernote/":http://hackerwins.github.io/summernote/
 
 h2. Heavyweights
 
