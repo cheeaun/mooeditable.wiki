@@ -27,6 +27,7 @@ h2. Lightweight versions
 * rataeditor (jQuery) "http://github.com/jfuentesa/rataeditor":http://github.com/jfuentesa/rataeditor
 * summernote (jQuery) "http://hackerwins.github.io/summernote/":http://hackerwins.github.io/summernote/
 * Quill "http://quilljs.com/":http://quilljs.com/
+* Trumbowyg "http://alex-d.github.io/Trumbowyg/":http://alex-d.github.io/Trumbowyg/
 
 h2. Heavyweights
 
