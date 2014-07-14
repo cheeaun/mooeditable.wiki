@@ -28,6 +28,7 @@ h2. Lightweight versions
 * summernote (jQuery) "http://hackerwins.github.io/summernote/":http://hackerwins.github.io/summernote/
 * Quill "http://quilljs.com/":http://quilljs.com/
 * Trumbowyg (jQuery) "http://alex-d.github.io/Trumbowyg/":http://alex-d.github.io/Trumbowyg/
+* Squire "http://neilj.github.io/Squire/":http://neilj.github.io/Squire/
 
 h2. Heavyweights
 
