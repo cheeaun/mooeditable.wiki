@@ -30,6 +30,7 @@ h2. Lightweight versions
 * Trumbowyg (jQuery) "http://alex-d.github.io/Trumbowyg/":http://alex-d.github.io/Trumbowyg/
 * Squire "http://neilj.github.io/Squire/":http://neilj.github.io/Squire/
 * Minislate (vanilla) "http://olivier-m.github.io/minislate/":http://olivier-m.github.io/minislate/
+* Medium.js () "http://jakiestfu.github.io/Medium.js/docs/":http://jakiestfu.github.io/Medium.js/docs/
 
 h2. Heavyweights
 
