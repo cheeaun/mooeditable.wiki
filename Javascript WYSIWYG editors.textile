@@ -1,4 +1,4 @@
-h2. Lightweight versions (updated >=2014)
+h2. Lightweight editors (updated >=2014)
 * Froala WYSIWYG (jQuery) "http://editor.froala.com/":http://editor.froala.com/ - "https://github.com/froala/wysiwyg-editor":https://github.com/froala/wysiwyg-editor
 * WYMeditor (jQuery) "http://wymeditor.github.io/wymeditor/":http://wymeditor.github.io/wymeditor/ - "https://github.com/wymeditor/wymeditor":https://github.com/wymeditor/wymeditor
 * jWYSIWYG (jQuery) "https://github.com/akzhan/jwysiwyg/":https://github.com/akzhan/jwysiwyg/
@@ -21,21 +21,7 @@ h2. Lightweight versions (updated 2013)
 * WYSIWYG (jQuery) "http://maccman.github.com/wysiwyg/":http://maccman.github.com/wysiwyg/
 * bootstrap-wysiwyg (jQuery) "https://github.com/mindmup/bootstrap-wysiwyg/":https://github.com/mindmup/bootstrap-wysiwyg/
 
-h2. Lightweight versions (updated <=2012)
-* NicEdit "http://nicedit.com/":http://nicedit.com/
-* uEditor (jQuery) "http://www.upian.com/upiansource/ueditor/en/":http://www.upian.com/upiansource/ueditor/en/
-* PunyMCE, from the authors of TinyMCE "http://github.com/spocke/punymce":http://github.com/spocke/punymce
-* WysiHat (Prototype) "http://github.com/37signals/wysihat":http://github.com/37signals/wysihat
-* widgEditor "http://code.google.com/p/widgeditor/":http://code.google.com/p/widgeditor/
-* ggEdit (MooTools) "http://code.google.com/p/ggedit/":http://code.google.com/p/ggedit/
-* Loki "http://code.google.com/p/loki-editor/":http://code.google.com/p/loki-editor/
-* MooRTE (MooTools) "http://github.com/siteroller/moorte":http://github.com/siteroller/moorte
-* lwrte (jQuery) "http://lwrte.googlecode.com/":http://lwrte.googlecode.com/
-* wkrte (jQuery) "http://wkrte.googlecode.com/":http://wkrte.googlecode.com/
-* wysihtml5 "https://github.com/xing/wysihtml5":https://github.com/xing/wysihtml5
-* SimpleHtml5Editor (ZeptoJs and coffeescript): "https://github.com/TheOtherNet/simpleHtml5Editor":https://github.com/TheOtherNet/simpleHtml5Editor
-
-h2. Heavyweights
+h2. Heavyweight editors
 * Aloha Editor "http://aloha-editor.com/":http://aloha-editor.com/
 * TinyMCE "http://tinymce.com/":http://tinymce.com/
 * CKEditor (next generation of FCKeditor) "http://ckeditor.com/":http://ckeditor.com/
