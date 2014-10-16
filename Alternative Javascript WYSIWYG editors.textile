@@ -1,4 +1,4 @@
-h2. Lightweight versions (updated 2014)
+h2. Lightweight versions (updated >=2014)
 * Froala WYSIWYG (jQuery) "http://editor.froala.com/":http://editor.froala.com/ - "https://github.com/froala/wysiwyg-editor":https://github.com/froala/wysiwyg-editor
 * WYMeditor (jQuery) "http://wymeditor.github.io/wymeditor/":http://wymeditor.github.io/wymeditor/ - "https://github.com/wymeditor/wymeditor":https://github.com/wymeditor/wymeditor
 * jWYSIWYG (jQuery) "https://github.com/akzhan/jwysiwyg/":https://github.com/akzhan/jwysiwyg/
