@@ -16,6 +16,7 @@
 - Squire http://neilj.github.io/Squire/ - https://github.com/neilj/Squire
 - Minislate (vanilla) http://olivier-m.github.io/minislate/ - https://github.com/olivier-m/minislate/
 - Medium.js http://jakiestfu.github.io/Medium.js/docs/ - https://github.com/jakiestfu/Medium.js/
+- MediumEditor http://daviferreira.github.io/medium-editor/ - https://github.com/daviferreira/medium-editor
 
 ## Lightweight versions (updated 2013)
 
