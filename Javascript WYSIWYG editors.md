@@ -1,5 +1,4 @@
-Lightweight editors (updated >=2014)
-===
+## Lightweight editors (updated >=2014)
 
 - Froala WYSIWYG (jQuery) http://editor.froala.com/ - https://github.com/froala/wysiwyg-editor
 - WYMeditor (jQuery) http://wymeditor.github.io/wymeditor/ - https://github.com/wymeditor/wymeditor
@@ -18,15 +17,13 @@ Lightweight editors (updated >=2014)
 - Minislate (vanilla) http://olivier-m.github.io/minislate/ - https://github.com/olivier-m/minislate/
 - Medium.js http://jakiestfu.github.io/Medium.js/docs/ - https://github.com/jakiestfu/Medium.js/
 
-Lightweight versions (updated 2013)
-===
+## Lightweight versions (updated 2013)
 
 - TinyEditor (jQuery) https://github.com/jessegreathouse/TinyEditor/
 - WYSIWYG (jQuery) http://maccman.github.com/wysiwyg/
 - bootstrap-wysiwyg (jQuery) https://github.com/mindmup/bootstrap-wysiwyg/
 
-Heavyweight editors
-===
+## Heavyweight editors
 
 - Aloha Editor http://aloha-editor.com/
 - TinyMCE http://tinymce.com/
