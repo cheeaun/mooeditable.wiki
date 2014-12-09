@@ -1,1 +1,1 @@
-sssa
+This page has moved to https://github.com/cheeaun/mooeditable/wiki/Javascript-WYSIWYG-editors
