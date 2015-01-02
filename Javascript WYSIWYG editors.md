@@ -1,4 +1,8 @@
-## Lightweight editors (updated >=2014)
+## Lightweight editors (updated 2015)
+
+- wysiwyg.js (vanilla+jQuery) http://wysiwygjs.github.io/ - https://github.com/wysiwygjs/wysiwyg.js
+
+## Lightweight editors (updated 2014)
 
 - Froala WYSIWYG (jQuery) http://editor.froala.com/ - https://github.com/froala/wysiwyg-editor
 - WYMeditor (jQuery) http://wymeditor.github.io/wymeditor/ - https://github.com/wymeditor/wymeditor
