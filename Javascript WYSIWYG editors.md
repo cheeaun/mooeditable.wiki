@@ -23,7 +23,7 @@
 - MediumEditor (vanilla) http://daviferreira.github.io/medium-editor/ - https://github.com/daviferreira/medium-editor
 - grande.js (vanilla) https://github.com/mduvall/grande.js
 - Pen (vanilla) https://github.com/sofish/pen
-- Dante (vanilla) https://github.com/michelson/Dante
+- Dante (jQuery, Underscore) https://github.com/michelson/Dante
 - Wysihtml (vanilla) http://wysihtml.com/
 
 ## Lightweight versions (updated 2013)
