@@ -7,7 +7,6 @@
 - Froala WYSIWYG (jQuery) http://editor.froala.com/ - https://github.com/froala/wysiwyg-editor
 - WYMeditor (jQuery) http://wymeditor.github.io/wymeditor/ - https://github.com/wymeditor/wymeditor
 - jWYSIWYG (jQuery) https://github.com/akzhan/jwysiwyg/
-- YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/
 - goog.editor (Closure Library) https://github.com/google/closure-library
 - jHtmlArea (jQuery) http://jhtmlarea.codeplex.com/
 - dijit.Editor (Dojo) http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
@@ -25,6 +24,7 @@
 - Pen (vanilla) https://github.com/sofish/pen
 - Dante (jQuery, Underscore) https://github.com/michelson/Dante
 - Wysihtml (vanilla) http://wysihtml.com/
+- ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Lightweight versions (updated 2013)
 
@@ -37,5 +37,5 @@
 - Aloha Editor http://aloha-editor.com/
 - TinyMCE http://tinymce.com/
 - CKEditor (next generation of FCKeditor) http://ckeditor.com/
-- YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/
 - Mercury Editor (jQuery, CoffeeScript, Rails) http://jejacks0n.github.com/mercury/
+- ~~YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
