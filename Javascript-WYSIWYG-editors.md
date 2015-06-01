@@ -26,6 +26,8 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 - [Squire](http://neilj.github.io/Squire/) - [can't paste images](https://github.com/neilj/Squire/issues/93)
 - [Hallo.js](http://hallojs.org/) - minimalistic jQueryUI plugin with floating toolbar; [can't paste images](https://github.com/bergie/hallo/issues/234)
 - [SCEditor](http://www.sceditor.com/) - [can't paste images](https://github.com/samclarke/SCEditor/issues/386)
+- [bootstrap3-wysiwyg](https://github.com/bootstrap-wysiwyg/bootstrap3-wysiwyg/issues/143)
+- [KindEditor](https://github.com/kindsoft/kindeditor/issues/184) - Korean project, can't paste images
 - [wysiwyg.js](http://wysiwygjs.github.io/) (vanilla or jQuery, <12KB) - [can't paste images](https://github.com/wysiwygjs/wysiwyg.js/issues/33)
 - [dijit.Editor](http://dojotoolkit.org/reference-guide/1.10/dijit/Editor.html) - part of the Dojo toolkit; nothing about images mentioned on the page
 - [Redactor](http://imperavi.com/redactor/) (jQuery) - commercial license starts at $99; not on GitHub; can't paste images
@@ -46,6 +48,7 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 
 ## No longer or dubiously maintained
 
+- [demarcate](https://github.com/will-hart/demarcate.js/issues/41) - convert Markdown to HTML. No update since Sep 2014. Can't paste images.
 - [jWYSIWYG](https://github.com/akzhan/jwysiwyg/) (jQuery) - [no issue tracking](https://github.com/akzhan/jwysiwyg/pull/23), [upstream seems dead](https://github.com/jwysiwyg/jwysiwyg/issues/317)
 - [grande.js](https://github.com/mduvall/grande.js) (vanilla) - [no update since July 2014](https://github.com/mduvall/grande.js/issues/79)
 - [jHtmlArea](http://jhtmlarea.codeplex.com/) (jQuery) - no updates since Apr 2014, can't paste images
@@ -60,3 +63,4 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 - [jQuery Notebook](https://github.com/raphaelcruzeiro/jquery-notebook/issues/125)
 - [CLEditor](https://groups.google.com/forum/#!topic/cleditor/npHzAY9RbD4)
 - [freshereditor](https://github.com/mquan/freshereditor/issues/12)
+- [NicEdit](https://github.com/danishkhan/NicEdit/issues/13) - [can't paste images](https://github.com/danishkhan/NicEdit/issues/14)
