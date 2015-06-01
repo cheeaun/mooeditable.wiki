@@ -5,21 +5,22 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 ## Lightweight editors (updated June 1st, 2015)
 
 - [WysiBB](https://github.com/wbb/WysiBB) - returns BBCode. Mobile-friendly.
-- [bootstrap-wysiwyg](https://github.com/mindmup/bootstrap-wysiwyg/) (jQuery) - 4K GitHub stars, built for MindMup, no demo (!)
+- [bootstrap-wysiwyg](https://github.com/mindmup/bootstrap-wysiwyg/) (jQuery) - 4K GitHub stars, built for MindMup, [no demo](https://github.com/steveathon/bootstrap-wysiwyg/issues/39)
 
 ### Can paste images and rich text
 
-- [Trumbowyg](http://alex-d.github.io/Trumbowyg/) (jQuery + 15KB minified)
 - [Summernote](http://summernote.org) (jQuery) - [GitHub](http://hackerwins.github.io/summernote/)
+- [AlloyEditor](http://alloyeditor.com/demo/) - based on CKEditor, with a modern UI. [800Kb minified, 180kB gzipped](https://github.com/liferay/alloy-editor/issues/229) is smaller than CKEditor out of the box. [No mobile support](https://github.com/liferay/alloy-editor/issues/226).
+- [Trumbowyg](http://alex-d.github.io/Trumbowyg/) (jQuery + 15KB minified) - can paste rich text with images, but [not images alone](https://github.com/Alex-D/Trumbowyg/issues/135)
 
 ## Can't paste images or rich text
 
 - [Dante](https://github.com/michelson/Dante) (jQuery, Underscore) - [image pasting is supposed to work, but doesn't](https://github.com/michelson/Dante/issues/33)
-- [Froala WYSIWYG](https://froala.com/wysiwyg-editor) (jQuery) - [GitHub](https://github.com/froala/wysiwyg-editor), [loses most of the rich formatting when pasting](https://github.com/froala/wysiwyg-editor/issues/552) before version 2
+- [Froala WYSIWYG](https://froala.com/wysiwyg-editor) (jQuery) - can paste images, but [loses most of the rich formatting when pasting](https://github.com/froala/wysiwyg-editor/issues/552) before version 2
 - [Wysihtml](http://wysihtml.com/) (vanilla) - actively-maintained fork of the Xing project; [loses rich text formatting when pasting](https://github.com/Voog/wysihtml/issues/180)
-- [MediumEditor](https://yabwe.github.io/medium-editor/) (vanilla)  - [GitHub](https://github.com/yabwe/medium-editor) - [can't paste images](https://github.com/yabwe/medium-editor/issues/657) and loses formatting when pasting rich text
+- [MediumEditor](https://yabwe.github.io/medium-editor/) (vanilla) - [GitHub](https://github.com/yabwe/medium-editor) - [can't paste images](https://github.com/yabwe/medium-editor/issues/657) and loses formatting when pasting rich text
 - [Quill](http://quilljs.com/) - collaborative editor; [can't paste images](https://github.com/quilljs/quill/issues/137)
-- [Minislate](https://github.com/olivier-m/minislate/) (vanilla) - , [can't paste images](https://github.com/olivier-m/minislate/issues/7)
+- [Minislate](https://github.com/olivier-m/minislate/) (vanilla) - [can't paste images](https://github.com/olivier-m/minislate/issues/7)
 - [Medium.js](https://github.com/jakiestfu/Medium.js/) (vanilla), [can't paste images from clipboard](https://github.com/jakiestfu/Medium.js/issues/102)
 - [ZenPen](http://zenpen.io) - [can't paste images from clipboard](https://github.com/tholman/zenpen/issues/119)
 - [Pen](https://github.com/sofish/pen) (vanilla) - [can't paste images from clipboard](https://github.com/sofish/pen/issues/151)
@@ -43,7 +44,6 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 
 - [TinyMCE](http://tinymce.com/)
 - [CKEditor](http://ckeditor.com/) (next generation of FCKeditor)
-- [AlloyEditor](http://alloyeditor.com/demo/) - based on CKEditor, with a modern UI. [800Kb minified](https://github.com/liferay/alloy-editor/issues/229).
 - [Aloha Editor](http://aloha-editor.com/) - [can't paste images](https://github.com/alohaeditor/Aloha-Editor/issues/1408)
 - [Mercury Editor](http://jejacks0n.github.com/mercury/) (jQuery, CoffeeScript, Rails) - [no updates since August 2014](https://github.com/jejacks0n/mercury/issues/478), [can't paste images](https://github.com/jejacks0n/mercury/issues/480)
 
