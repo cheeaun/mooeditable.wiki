@@ -16,7 +16,7 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 
 - [Dante](https://github.com/michelson/Dante) (jQuery, Underscore) - [image pasting is supposed to work, but doesn't](https://github.com/michelson/Dante/issues/33)
 - [Froala WYSIWYG](https://froala.com/wysiwyg-editor) (jQuery) - [GitHub](https://github.com/froala/wysiwyg-editor), [loses most of the rich formatting when pasting](https://github.com/froala/wysiwyg-editor/issues/552) before version 2
-- [Wysihtml](http://wysihtml.com/) (vanilla) - loses rich text formatting when pasting
+- [Wysihtml](http://wysihtml.com/) (vanilla) - actively-maintained fork of the Xing project; [loses rich text formatting when pasting](https://github.com/Voog/wysihtml/issues/180)
 - [MediumEditor](https://yabwe.github.io/medium-editor/) (vanilla)  - [GitHub](https://github.com/yabwe/medium-editor) - [can't paste images](https://github.com/yabwe/medium-editor/issues/657) and loses formatting when pasting rich text
 - [Quill](http://quilljs.com/) - collaborative editor; [can't paste images](https://github.com/quilljs/quill/issues/137)
 - [Minislate](https://github.com/olivier-m/minislate/) (vanilla) - , [can't paste images](https://github.com/olivier-m/minislate/issues/7)
