@@ -40,10 +40,10 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 
 ## Heavyweight editors
 
-- [Aloha Editor](http://aloha-editor.com/)
 - [TinyMCE](http://tinymce.com/)
 - [CKEditor](http://ckeditor.com/) (next generation of FCKeditor)
 - [AlloyEditor](http://alloyeditor.com/demo/) - based on CKEditor, with a modern UI. [800Kb minified](https://github.com/liferay/alloy-editor/issues/229).
+- [Aloha Editor](http://aloha-editor.com/) - [can't paste images](https://github.com/alohaeditor/Aloha-Editor/issues/1408)
 - [Mercury Editor](http://jejacks0n.github.com/mercury/) (jQuery, CoffeeScript, Rails) - [no updates since August 2014](https://github.com/jejacks0n/mercury/issues/478), [can't paste images](https://github.com/jejacks0n/mercury/issues/480)
 
 ## No longer or dubiously maintained
