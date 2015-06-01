@@ -27,6 +27,7 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 - [Hallo.js](http://hallojs.org/) - minimalistic jQueryUI plugin with floating toolbar; [can't paste images](https://github.com/bergie/hallo/issues/234)
 - [SCEditor](http://www.sceditor.com/) - [can't paste images](https://github.com/samclarke/SCEditor/issues/386)
 - [bootstrap3-wysiwyg](https://github.com/bootstrap-wysiwyg/bootstrap3-wysiwyg/issues/143)
+- [Suyati line control](https://github.com/suyati/line-control/), [can't paste standalone image from clipboard](https://github.com/suyati/line-control/issues/26)
 - [KindEditor](https://github.com/kindsoft/kindeditor/issues/184) - Korean project, can't paste images
 - [wysiwyg.js](http://wysiwygjs.github.io/) (vanilla or jQuery, <12KB) - [can't paste images](https://github.com/wysiwygjs/wysiwyg.js/issues/33)
 - [dijit.Editor](http://dojotoolkit.org/reference-guide/1.10/dijit/Editor.html) - part of the Dojo toolkit; nothing about images mentioned on the page
@@ -56,7 +57,6 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 - ~~YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 - [WYSIWYG](http://maccman.github.com/wysiwyg/) (jQuery) - [abandoned](https://github.com/maccman/wysiwyg/issues/3)
 - [jQueryTE](http://jqueryte.com/) - 19KB. [GitHub](http://jqueryte.com/) is apparently abandoned.
-- [Suyati line control](https://github.com/suyati/line-control/issues/33)
 - [Yellow text](https://github.com/stefanvermaas/yellow-text/issues/36)
 - [TinyEditor](https://github.com/jessegreathouse/TinyEditor/) (jQuery) - dead since Oct 2013
 - [elRTE](https://github.com/Studio-42/elRTE/issues/15)
