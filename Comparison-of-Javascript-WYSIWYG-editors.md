@@ -10,12 +10,12 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 ### Can paste images and rich text
 
 - [Trumbowyg](http://alex-d.github.io/Trumbowyg/) (jQuery + 15KB minified)
-- [Froala WYSIWYG](https://froala.com/wysiwyg-editor) (jQuery) - [GitHub](https://github.com/froala/wysiwyg-editor)
 - [Summernote](http://summernote.org) (jQuery) - [GitHub](http://hackerwins.github.io/summernote/)
 
 ## Can't paste images or rich text
 
 - [Dante](https://github.com/michelson/Dante) (jQuery, Underscore) - [image pasting is supposed to work, but doesn't](https://github.com/michelson/Dante/issues/33)
+- [Froala WYSIWYG](https://froala.com/wysiwyg-editor) (jQuery) - [GitHub](https://github.com/froala/wysiwyg-editor), [loses most of the rich formatting when pasting](https://github.com/froala/wysiwyg-editor/issues/552) before version 2
 - [Wysihtml](http://wysihtml.com/) (vanilla) - loses rich text formatting when pasting
 - [MediumEditor](https://yabwe.github.io/medium-editor/) (vanilla)  - [GitHub](https://github.com/yabwe/medium-editor) - [can't paste images](https://github.com/yabwe/medium-editor/issues/657) and loses formatting when pasting rich text
 - [Quill](http://quilljs.com/) - collaborative editor; [can't paste images](https://github.com/quilljs/quill/issues/137)
@@ -61,6 +61,6 @@ Please help improve the [comparison table](http://socialcompare.com/en/compariso
 - [TinyEditor](https://github.com/jessegreathouse/TinyEditor/) (jQuery) - dead since Oct 2013
 - [elRTE](https://github.com/Studio-42/elRTE/issues/15)
 - [jQuery Notebook](https://github.com/raphaelcruzeiro/jquery-notebook/issues/125)
-- [CLEditor](https://groups.google.com/forum/#!topic/cleditor/npHzAY9RbD4)
+- [CLEditor](https://groups.google.com/forum/#!topic/cleditor/npHzAY9RbD4); can't paste standalone images or from Word
 - [freshereditor](https://github.com/mquan/freshereditor/issues/12)
 - [NicEdit](https://github.com/danishkhan/NicEdit/issues/13) - [can't paste images](https://github.com/danishkhan/NicEdit/issues/14)
