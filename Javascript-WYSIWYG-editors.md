@@ -1,3 +1,11 @@
+I realise that some people modify this page multiple times and did **A LOT** of changes. At first, the page is at https://github.com/cheeaun/mooeditable/wiki/Alternative-Javascript-WYSIWYG-editors and I updated it many, many times. Later someone deleted it (accidentally?) and recreated the page. All history is gone and I can't even revert back to my own last revision. Then the title was renamed and break all the old (perma-)links, I have to create the old page with the old title to redirect to the new one. Some people even (accidentally again?) edit the page with random text 'asdfasdf' and messed things up few times.
+
+I'm getting tired with all these "sudden and unexpected big changes". I just want a simple page with links to the latest WYSIWYG editors. I'm restricting editing to collaborators only for now. If you want your work/review/link/changes to be added here, please contact me on Twitter [@cheeaun](https://twitter.com/cheeaun) and let's discuss.
+
+Cheers,
+
+--
+
 ## Lightweight editors (updated 2015)
 
 - wysiwyg.js (vanilla+jQuery) http://wysiwygjs.github.io/ - https://github.com/wysiwygjs/wysiwyg.js
