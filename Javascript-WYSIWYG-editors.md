@@ -32,6 +32,7 @@ Cheers,
 - Pen (vanilla) https://github.com/sofish/pen
 - Dante (jQuery, Underscore) https://github.com/michelson/Dante
 - Wysihtml (vanilla) http://wysihtml.com/
+- Summernote (jQuery) http://summernote.org/
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Lightweight versions (updated 2013)
