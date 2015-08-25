@@ -6,11 +6,7 @@ Cheers,
 
 --
 
-## Lightweight editors (updated 2015)
-
-- wysiwyg.js (vanilla+jQuery) http://wysiwygjs.github.io/ - https://github.com/wysiwygjs/wysiwyg.js
-
-## Lightweight editors (updated 2014)
+## Lightweight editors
 
 - Froala WYSIWYG (jQuery) http://froala.com/wysiwyg-editor - https://github.com/froala/wysiwyg-editor
 - WYMeditor (jQuery) http://wymeditor.github.io/wymeditor/ - https://github.com/wymeditor/wymeditor
@@ -33,13 +29,13 @@ Cheers,
 - Dante (jQuery, Underscore) https://github.com/michelson/Dante
 - Wysihtml (vanilla) http://wysihtml.com/
 - Summernote (jQuery) http://summernote.org/
-- ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
-
-## Lightweight versions (updated 2013)
-
+- wysiwyg.js (vanilla+jQuery) http://wysiwygjs.github.io/ - https://github.com/wysiwygjs/wysiwyg.js
 - TinyEditor (jQuery) https://github.com/jessegreathouse/TinyEditor/
 - WYSIWYG (jQuery) http://maccman.github.com/wysiwyg/
 - bootstrap-wysiwyg (jQuery) https://github.com/mindmup/bootstrap-wysiwyg/
+- Scribe (vanilla) https://github.com/guardian/scribe
+- Textbox.io (vanilla) https://textbox.io/
+- ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
 
@@ -47,4 +43,5 @@ Cheers,
 - TinyMCE http://tinymce.com/
 - CKEditor (next generation of FCKeditor) http://ckeditor.com/
 - Mercury Editor (jQuery, CoffeeScript, Rails) http://jejacks0n.github.com/mercury/
+- WebODF http://webodf.org/
 - ~~YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
