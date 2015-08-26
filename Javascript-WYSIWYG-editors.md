@@ -35,6 +35,8 @@ Cheers,
 - bootstrap-wysiwyg (jQuery) https://github.com/mindmup/bootstrap-wysiwyg/
 - Scribe (vanilla) https://github.com/guardian/scribe
 - Textbox.io (vanilla) https://textbox.io/
+- Woofmark (vanilla) http://bevacqua.github.io/woofmark/
+- Content-Kit Editor (vanilla) https://github.com/bustlelabs/content-kit-editor
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
