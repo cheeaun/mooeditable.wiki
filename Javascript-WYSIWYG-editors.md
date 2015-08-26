@@ -37,6 +37,7 @@ Cheers,
 - Textbox.io (vanilla) https://textbox.io/
 - Woofmark (vanilla) http://bevacqua.github.io/woofmark/
 - Content-Kit Editor (vanilla) https://github.com/bustlelabs/content-kit-editor
+- Etherpad Lite (vanilla) https://github.com/ether/etherpad-lite
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
