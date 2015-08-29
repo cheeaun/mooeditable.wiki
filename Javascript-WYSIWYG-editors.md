@@ -45,6 +45,7 @@ Cheers,
 - Aloha Editor http://aloha-editor.com/
 - TinyMCE http://tinymce.com/
 - CKEditor (next generation of FCKeditor) http://ckeditor.com/
+- Alloy Editor (built on top of CKEditor) http://alloyeditor.com/
 - Mercury Editor (jQuery, CoffeeScript, Rails) http://jejacks0n.github.com/mercury/
 - WebODF http://webodf.org/
 - ~~YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
