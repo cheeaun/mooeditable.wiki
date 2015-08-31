@@ -49,3 +49,7 @@ Cheers,
 - Mercury Editor (jQuery, CoffeeScript, Rails) http://jejacks0n.github.com/mercury/
 - WebODF http://webodf.org/
 - ~~YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
+
+## Markdown/(almost-)WYSWIYG editors
+
+- SimpleMDE http://nextstepwebs.github.io/simplemde-markdown-editor/
