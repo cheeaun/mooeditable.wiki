@@ -38,6 +38,7 @@ Cheers,
 - Woofmark (vanilla) http://bevacqua.github.io/woofmark/
 - Content-Kit Editor (vanilla) https://github.com/bustlelabs/content-kit-editor
 - Etherpad Lite (vanilla) https://github.com/ether/etherpad-lite
+- ProseMirror (vanilla) http://prosemirror.net/
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
