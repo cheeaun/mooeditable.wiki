@@ -39,6 +39,7 @@ Cheers,
 - Content-Kit Editor (vanilla) https://github.com/bustlelabs/content-kit-editor
 - Etherpad Lite (vanilla) https://github.com/ether/etherpad-lite
 - ProseMirror (vanilla) http://prosemirror.net/
+- ContentTools (vanilla) http://getcontenttools.com/
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
