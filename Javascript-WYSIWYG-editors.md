@@ -58,6 +58,7 @@ Cheers,
 
 - Draft.js (React) http://facebook.github.io/draft-js/
 - Mobiledoc Kit (jQuery) https://github.com/bustlelabs/mobiledoc-kit
+- Substance http://substance.io/
 
 ## Markdown/(almost-)WYSWIYG editors
 
