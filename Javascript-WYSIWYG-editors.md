@@ -54,6 +54,11 @@ Cheers,
 - WebODF http://webodf.org/
 - ~~YUI Rich Text Editor - Editor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
+## Frameworks/Toolkits
+
+- Draft.js (React) http://facebook.github.io/draft-js/
+- Mobiledoc Kit (jQuery) https://github.com/bustlelabs/mobiledoc-kit
+
 ## Markdown/(almost-)WYSWIYG editors
 
 - SimpleMDE http://nextstepwebs.github.io/simplemde-markdown-editor/
