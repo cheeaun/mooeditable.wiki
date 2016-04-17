@@ -41,7 +41,7 @@ Cheers,
 - ProseMirror (vanilla) http://prosemirror.net/
 - ContentTools (vanilla) http://getcontenttools.com/
 - Trix (vanilla) http://trix-editor.org/
-- Jodit (jQuery) http://xdsoft.net/jodit/
+- Jodit (vanilla) http://xdsoft.net/jodit/
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
