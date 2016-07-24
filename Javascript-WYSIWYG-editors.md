@@ -15,7 +15,7 @@ Cheers,
 - jHtmlArea (jQuery) http://jhtmlarea.codeplex.com/
 - dijit.Editor (Dojo) http://www.dojotoolkit.org/reference-guide/dijit/Editor.html
 - CLEditor (jQuery) http://premiumsoftware.net/cleditor/
-- Redactor (jQuery) http://redactorjs.com/
+- Redactor (jQuery) https://imperavi.com/redactor/
 - rataeditor (jQuery) http://github.com/jfuentesa/rataeditor
 - summernote (jQuery) http://hackerwins.github.io/summernote/
 - Quill http://quilljs.com/
