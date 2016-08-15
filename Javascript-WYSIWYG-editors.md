@@ -42,6 +42,7 @@ Cheers,
 - ContentTools (vanilla) http://getcontenttools.com/
 - Trix (vanilla) http://trix-editor.org/
 - Jodit (vanilla) http://xdsoft.net/jodit/
+- react-rte (React) https://github.com/sstur/react-rte
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
@@ -63,3 +64,5 @@ Cheers,
 ## Markdown/(almost-)WYSWIYG editors
 
 - SimpleMDE http://nextstepwebs.github.io/simplemde-markdown-editor/
+
+**More**: https://github.com/iDoRecall/comparisons/blob/master/JavaScript-WYSIWYG-editors.md
