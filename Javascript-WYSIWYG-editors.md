@@ -17,7 +17,7 @@ Cheers,
 - CLEditor (jQuery) http://premiumsoftware.net/cleditor/
 - Redactor (jQuery) https://imperavi.com/redactor/
 - rataeditor (jQuery) http://github.com/jfuentesa/rataeditor
-- summernote (jQuery) http://hackerwins.github.io/summernote/
+- summernote (jQuery) http://summernote.org
 - Quill http://quilljs.com/
 - Trumbowyg (jQuery) http://alex-d.github.io/Trumbowyg/
 - Squire http://neilj.github.io/Squire/ - https://github.com/neilj/Squire
