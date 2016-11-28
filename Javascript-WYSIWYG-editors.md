@@ -27,6 +27,7 @@ Cheers,
 - grande.js (vanilla) https://github.com/mduvall/grande.js
 - Pen (vanilla) https://github.com/sofish/pen
 - Dante (jQuery, Underscore) https://github.com/michelson/Dante
+- Dante2 (Draft.js) https://github.com/michelson/dante2
 - Wysihtml (vanilla) http://wysihtml.com/
 - Summernote (jQuery) http://summernote.org/
 - wysiwyg.js (vanilla+jQuery) http://wysiwygjs.github.io/ - https://github.com/wysiwygjs/wysiwyg.js
