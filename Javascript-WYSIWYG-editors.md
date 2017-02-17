@@ -66,4 +66,4 @@ Cheers,
 
 - SimpleMDE http://nextstepwebs.github.io/simplemde-markdown-editor/
 
-**More**: https://github.com/iDoRecall/comparisons/blob/master/JavaScript-WYSIWYG-editors.md
+**More**: https://github.com/dandv/comparisons/blob/master/JavaScript-WYSIWYG-editors.md
