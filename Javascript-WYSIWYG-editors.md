@@ -44,6 +44,7 @@ Cheers,
 - Trix (vanilla) http://trix-editor.org/
 - Jodit (vanilla) http://xdsoft.net/jodit/
 - react-rte (React) https://github.com/sstur/react-rte
+- Pell (vanilla) https://github.com/jaredreich/pell
 - ~~YUI Rich Text Editor - SimpleEditor (YUI) http://developer.yahoo.com/yui/editor/~~ [DEPRECATED]
 
 ## Heavyweight editors
